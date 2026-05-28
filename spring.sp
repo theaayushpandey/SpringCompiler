@@ -51,12 +51,33 @@ show->x;
 
 
 //conditional
-
 age<-take;
 if (age>18) {
     show -> "age is greater than 18";
 } else {
     show -> "age is not greater than 18";
+}
+
+// Single-line comments are supported using double slashes like this
+
+// Testing all three loops (while, do-while, for)
+show -> "--- Testing while loop ---";
+i <- 0;
+while (i < 3) {
+    show -> i;
+    i <- i + 1;
+}
+
+show -> "--- Testing do-while loop ---";
+j <- 0;
+do {
+    show -> j;
+    j <- j + 1;
+} while (j < 3);
+
+show -> "--- Testing for loop ---";
+for (k <- 0; k < 3; k <- k + 1) {
+    show -> k;
 }
 
 
