@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌱 Spring Compiler Web IDE</title>
+    <!-- Inter UI Font and JetBrains Mono for Code Editor -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <!-- CodeMirror Editor Stylesheets -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/codemirror.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/theme/dracula.min.css">
+    <!-- Custom theme styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header Banner with pulsing status indicator -->
+        <header class="header">
+            <div class="logo">
+                <span class="icon">🌱</span>
+                <h1>Spring Web IDE</h1>
+            </div>
+            <div class="status-indicator">
+                <span class="status-dot green" id="status-dot"></span>
+                <span class="status-text" id="status-text">Status: Ready</span>
+            </div>
+        </header>
+
+        <!-- Main Workspace Pane -->
+        <main class="workspace">
+            <!-- Preset examples and Run Code action buttons -->
+            <div class="toolbar">
+                <div class="presets">
+                    <label>Examples:</label>
+                    <button class="btn btn-preset" onclick="loadExample('while')">While Loop</button>
+                    <button class="btn btn-preset" onclick="loadExample('dowhile')">Do-While</button>
+                    <button class="btn btn-preset" onclick="loadExample('for')">For Loop</button>
+                    <button class="btn btn-preset" onclick="loadExample('array')">Arrays</button>
+                    <button class="btn btn-preset btn-highlight" onclick="loadExample('mixed')">Mixed Demo</button>
+                </div>
+                <button class="btn btn-run" id="run-btn">
+                    <span class="run-icon">▶</span> Run Program
+                </button>
+            </div>
+
+            <!-- Left and Right split panels -->
+            <div class="panels-grid">
+                <!-- Code Editor Panel -->
+                <div class="panel editor-panel">
+                    <div class="panel-header">
+                        <h2>Source Code Editor</h2>
+                    </div>
+                    <div class="editor-wrapper">
+                        <textarea id="code-editor"></textarea>
+                    </div>
+                </div>
+
+                <!-- Console Output Log Panel -->
+                <div class="panel console-panel">
+                    <div class="panel-header">
+                        <h2>Console Output</h2>
+                    </div>
+                    <pre class="console-output" id="console-output">Loading IDE...</pre>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- CodeMirror text editor CDN packages -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/addon/mode/simple.min.js"></script>
+    <!-- Code Editor highlighter & compile request script -->
+    <script src="script.js"></script>
+</body>
+</html>

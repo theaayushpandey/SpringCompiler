@@ -1,0 +1,221 @@
+/* Custom Styles for Spring Compiler Web IDE.
+ * Clean, simple dark layout using a Dracula-inspired color scheme.
+ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background-color: #1a1a20;
+    color: #f8f8f2;
+    overflow: hidden;
+    height: 100vh;
+}
+
+/* Page Layout Container */
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* Top Navigation Header Banner */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    background-color: #111115;
+    border-bottom: 1px solid #282a36;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo h1 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #50fa7b; /* Dracula green */
+}
+
+/* Status Indicator widget */
+.status-indicator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.status-dot.green { background-color: #50fa7b; }
+.status-dot.yellow { background-color: #f1fa8c; }
+.status-dot.red { background-color: #ff5555; }
+
+.status-text {
+    font-size: 13px;
+    color: #a9a9b3;
+}
+
+/* Main workspace area grid */
+.workspace {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 16px 24px;
+    gap: 16px;
+}
+
+/* Actions and Preset Selector Toolbar */
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 16px;
+    background-color: #21222c;
+    border: 1px solid #282a36;
+    border-radius: 6px;
+}
+
+.presets {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.presets label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #bd93f9;
+}
+
+/* Button general classes */
+.btn {
+    padding: 6px 14px;
+    border: 1px solid #282a36;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    background-color: #282a36;
+    color: #f8f8f2;
+    transition: background-color 0.2s ease;
+}
+
+.btn-preset {
+    color: #8be9fd;
+}
+
+.btn-preset:hover {
+    background-color: #8be9fd;
+    color: #1a1a20;
+}
+
+.btn-highlight {
+    color: #ff79c6;
+}
+
+.btn-highlight:hover {
+    background-color: #ff79c6;
+    color: #1a1a20;
+}
+
+.btn-run {
+    background-color: #50fa7b;
+    color: #1a1a20;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 8px 20px;
+}
+
+.btn-run:hover {
+    background-color: #8be9fd;
+}
+
+/* Split Column Grid */
+.panels-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    flex: 1;
+    min-height: 0;
+}
+
+/* Editor & Console panels */
+.panel {
+    display: flex;
+    flex-direction: column;
+    background-color: #21222c;
+    border: 1px solid #282a36;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.panel-header {
+    padding: 10px 16px;
+    background-color: #1a1a20;
+    border-bottom: 1px solid #282a36;
+}
+
+.panel-header h2 {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.editor-panel .panel-header h2 { color: #8be9fd; }
+.console-panel .panel-header h2 { color: #ff79c6; }
+
+/* Editor CodeMirror container */
+.editor-wrapper {
+    flex: 1;
+    overflow: hidden;
+}
+
+.CodeMirror {
+    height: 100% !important;
+    font-family: 'JetBrains Mono', monospace !important;
+    font-size: 14px !important;
+    background-color: #15151a !important;
+}
+
+/* Console terminal output */
+.console-output {
+    flex: 1;
+    padding: 16px;
+    margin: 0;
+    background-color: #0b0b0d;
+    color: #50fa7b;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #111115;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #44475a;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #6272a4;
+}

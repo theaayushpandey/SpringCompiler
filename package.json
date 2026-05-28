@@ -1,0 +1,12 @@
+{
+  "name": "spring-compiler-ide",
+  "version": "1.0.0",
+  "description": "Web-based IDE for Spring Compiler",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
